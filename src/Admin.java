@@ -22,13 +22,11 @@ public class Admin extends Person {
     public boolean checkPassword(String inputPassword) {
         return this.password.equals(inputPassword);
     }
-
-    @Override
+    
     public String getRole() {
         return "Administrator";
     }
 
-    @Override
     public void displayInfo() {
         System.out.println("Role: " + getRole() +
                 "\nName: " + getFullName() +
