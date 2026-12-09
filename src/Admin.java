@@ -4,8 +4,8 @@ public class Admin extends Person {
     private String username;
     private String password;
 
-    public Admin(String fname, String lname, int age, String department, String username, String password) {
-        super(fname, lname, age);
+    public Admin(String department, String username, String password) {
+        super("", "", 0);
         this.department = department;
         this.username = username;
         this.password = password;
